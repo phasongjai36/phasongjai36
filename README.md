@@ -1,16 +1,23 @@
-## Hi there 👋
+# สวัสดี ฉันคือ Natthanicha
 
-<!--
-**phasongjai36/phasongjai36** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+สร้างเว็บแอปฟูลสแต็กด้วย AI + free-tier tools  
+โฟกัสระบบธุรกิจจริง (billing, installment, PromptPay) โดยไม่ต้องเขียนโค้ดเองทั้งหมด
 
-Here are some ideas to get you started:
+### กำลังทำอยู่ตอนนี้
+- **Smart Bill Hub** — ระบบเก็บเงินรายงวด + QR PromptPay สำหรับร้านดอกไม้ Niche Blooms
+- ใช้ AI ช่วยสร้างและดูแลโปรเจกต์ทั้ง frontend / backend / database
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### โปรเจกต์หลัก
+| โปรเจกต์ | สิ่งที่ทำ | ลิงก์ |
+|---------|---------|------|
+| **NichebloomsSmartBillProject** | ระบบลูกค้า + งวดชำระ + บิล + PromptPay QR (React + Supabase + Vercel) | [ดูโปรเจกต์](https://github.com/phasongjai36/NichebloomsSmartBillProject) |
+| **NICHEBLOOMS_Smart_Bill_Hub** | เวอร์ชันก่อนหน้า (TypeScript + Express) | [ดูโปรเจกต์](https://github.com/phasongjai36/NICHEBLOOMS_Smart_Bill_Hub) |
+
+### ทักษะที่ใช้บ่อย
+- Frontend: React, TypeScript, Tailwind, Vite
+- Backend / Serverless: Node.js, Vercel Functions
+- Database & Auth: Supabase (PostgreSQL + Google OAuth)
+- Integrations & Tooling: PromptPay QR, free-tier APIs
+
+### ติดต่อ
+- GitHub: [phasongjai36](https://github.com/phasongjai36)
