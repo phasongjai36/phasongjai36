@@ -1,6 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=101C19&amp;height=150&amp;section=header&amp;text=Natthanicha&amp;fontSize=44&amp;fontColor=D8BD87" width="100%" alt="Natthanicha">
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://capsule-render.vercel.app/api?type=rect&amp;color=263630&amp;height=145&amp;section=header&amp;text=Natthanicha&amp;fontSize=42&amp;fontColor=E7E9DF"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://capsule-render.vercel.app/api?type=rect&amp;color=E5EDE7&amp;height=145&amp;section=header&amp;text=Natthanicha&amp;fontSize=42&amp;fontColor=405A4B"
+  />
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&amp;color=E5EDE7&amp;height=145&amp;section=header&amp;text=Natthanicha&amp;fontSize=42&amp;fontColor=405A4B"
+    width="100%"
+    alt="Natthanicha"
+  />
+</picture>
 
 ### 🌸 Floral Craft × AI-Assisted Development
 
