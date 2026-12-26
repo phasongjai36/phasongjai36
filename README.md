@@ -1,12 +1,12 @@
 <div align="center">
 
-# 🌸 Hello, I'm Natthanicha
+<img src="https://capsule-render.vercel.app/api?type=rect&color=101C19&height=130&section=header&text=Natthanicha&fontSize=42&fontColor=D8BD87&animation=fadeIn" width="100%" alt="Natthanicha">
 
-### คนทำงานดอกไม้ที่กำลังเรียนรู้โลกของ AI 🌱
+### 🌸 Floral Craft × AI-Assisted Development
 
-🇹🇭 Thailand | 🌸 Floral & Craft Design | 💻 AI-Assisted Development
+🇹🇭 Thailand · 🌿 Learning by Doing · 💻 Free-Tier First
 
-*Learning by doing, one small step at a time.*
+*Still learning. Still creating. Still moving forward.*
 
 </div>
 
